@@ -94,7 +94,7 @@ int main() {
 
     if (!fs::exists(inputDir) || !fs::is_directory(inputDir)) {
         std::cerr << "Input directory '" << inputDir.string()
-            << "' not found. input Æú´õ ¸¸µé°í ÀÌ¹ÌÁö ³Ö¾îÁÖ¼¼¿ä.\n";
+            << "' not found. input í´ë” ë§Œë“¤ê³  ì´ë¯¸ì§€ ë„£ì–´ì£¼ì„¸ìš”.\n";
         return 1;
     }
     fs::create_directories(outputDir);
